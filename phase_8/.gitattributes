@@ -1,0 +1,11 @@
+# Unix (LF) line endings on every computer. The script runs in bash and the
+# flow runs in Linux (Docker); a Windows checkout with CRLF endings would
+# break scripts/synth_report.sh ("bad interpreter", "$'\r': command not found").
+* text=auto eol=lf
+*.sh    text eol=lf
+*.py    text eol=lf
+*.tcl   text eol=lf
+*.v     text eol=lf
+*.hex   text eol=lf
+*.trace text eol=lf
+*.md    text eol=lf
